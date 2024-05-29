@@ -3,7 +3,7 @@
 
 1. Download the Copilot Extension file (.vsix) from https://marketplace.visualstudio.com/items?itemName=GitHub.copilot. 
 2. Add the file to your workspace in VS Code Server (you can drag and drop from your local environment).
-3. Right click on the file and hit "Install extension" on the bottom. 
+3. Right click on the file and hit "Install VSIX Extension" on the bottom. 
 4. Once installed, an alert in the bottom right should appear saying something like "Github Copilot needs to sign in to Github". Authenticate using the instructions and you should be all set. 
 
 Note: At the moment, you need to re-do step 4 every time you open a new VS Code Server session. 
