@@ -8,3 +8,4 @@
 
 Note: At the moment, you need to re-do step 4 every time you open a new VS Code Server session. 
 
+Also note that this process doesn't seem to work for [CoPilot Chat](https://marketplace.visualstudio.com/items?itemName=GitHub.copilot-chat).
